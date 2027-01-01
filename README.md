@@ -1,6 +1,6 @@
 # mailchecker
 
-A Python command-line project. For now, it only prints a greeting.
+Prints the sender, subject and links of `.eml` email files.
 
 ## Setup
 
@@ -8,7 +8,7 @@ Install [uv](https://docs.astral.sh/uv/), then run:
 
 ```bash
 uv sync
-uv run mailchecker
+uv run mailchecker samples/*.eml
 ```
 
 ## Checks
@@ -35,6 +35,7 @@ CI runs all four checks on GitHub for every pull request and every push to `main
 | File | Purpose |
 |---|---|
 | `src/mailchecker/__init__.py` | The code; `main()` is what the `mailchecker` command runs |
+| `samples/` | Made-up emails to try the program on |
 | `tests/test_main.py` | Tests, run by pytest |
 | `pyproject.toml` | Project details, dependencies and tool settings |
 | `uv.lock` | Exact package versions; commit it, but don't edit it by hand |
