@@ -1,0 +1,28 @@
+From: Book Nook <orders@booknook.example>
+To: sam@home.example
+Subject: =?utf-8?q?Your_receipt_=E2=80=93_order_1182?=
+Date: Tue, 08 Dec 2026 14:12:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="b1"
+
+--b1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Thanks for your order! Total: =E2=82=AC24.50
+
+Track your parcel: https://booknook.example/orders/track?order=3D1182&email=
+=3Dsam
+
+--b1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><body>
+<p>Thanks for your order! Total: =E2=82=AC24.50</p>
+<p><a href=3D"https://booknook.example/orders/track?order=3D1182&amp;email=
+=3Dsam">Track your parcel</a></p>
+<p><a href=3D"https://booknook.example/help">Get help</a></p>
+</body></html>
+
+--b1--

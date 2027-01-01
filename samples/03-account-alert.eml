@@ -1,0 +1,13 @@
+From: Example Bank <security@bank.example>
+Reply-To: helpdesk@account-check.example
+To: sam@home.example
+Subject: Action needed: confirm your account
+Date: Wed, 09 Dec 2026 03:41:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+We noticed an unusual sign-in.
+
+Confirm your details at http://account-check.example/login.
+Our real site is https://bank.example (no action needed there).

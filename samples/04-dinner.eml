@@ -1,0 +1,9 @@
+From: Robin <robin@home.example>
+To: sam@home.example
+Subject: Dinner on Friday?
+Date: Thu, 10 Dec 2026 17:30:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+<html><body><p>Are you free on Friday? I'm making lasagne.</p></body></html>
